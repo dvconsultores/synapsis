@@ -1,0 +1,180 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "sectors": "Sectors",
+    "experience": "Experience",
+    "contact": "Contact",
+    "cta": "Free Consultation"
+  },
+  "hero": {
+    "label": "GLOBAL STRATEGIC CONSULTING",
+    "headline": "Transforming Complex Projects into Resilient Assets",
+    "description": "With 27+ years of experience, we integrate engineering, technology, and regulatory compliance to optimize critical value chains in the USA, Europe, and Latin America.",
+    "primaryCta": "Discover Our Solutions",
+    "secondaryCta": "Contact Us",
+    "trustBadge": "✓ Operating in 15+ countries | ✓ $2.5B+ in executed projects"
+  },
+  "about": {
+    "label": "WHO WE ARE",
+    "headline": "The Central Node of Operational Excellence",
+    "paragraph1": "Synapsis Global Inc. is an allied corporation with corporate and operational experience in public and private sectors. We specialize in technical, strategic, traceable, and regulatory integration to optimize processes through continuous improvement.",
+    "paragraph2": "We serve as a strategic bridge between the United States, Europe, and Latin America, offering modular, traceable, and scalable solutions that strengthen the resilience, efficiency, and profitability of our clients.",
+    "highlight": "27+ years of experience | Operations in 15+ countries | $2.5B+ in executed projects",
+    "stats": {
+      "years": { "value": "27+", "label": "Years of Experience" },
+      "countries": { "value": "15+", "label": "Countries" },
+      "projects": { "value": "$2.5B+", "label": "Projects Executed" },
+      "platforms": { "value": "6", "label": "Modular Platforms" }
+    }
+  },
+  "services": {
+    "label": "OUR PLATFORMS",
+    "headline": "Six Interoperable Modules for Comprehensive Transformation",
+    "description": "Each platform is a module that feeds from the same base capabilities, enabling total replicability, scalability, and interoperability.",
+    "platforms": [
+      {
+        "title": "Strategic Value Chain Integration",
+        "description": "Integrates, optimizes, and strengthens critical value chains through mapping, system integration, and strategic node design.",
+        "features": ["Value chain mapping", "System integration", "International benchmarking"]
+      },
+      {
+        "title": "Regulatory & Compliance Systems",
+        "description": "Standardization, compliance, and multi-level governance under ISO, API, ASME, IEC standards.",
+        "features": ["ISO implementation", "Internal audits", "ESG matrices"]
+      },
+      {
+        "title": "Digital & Operational Intelligence",
+        "description": "Advanced digitalization for control, traceability, and real-time decision making.",
+        "features": ["Digital twins", "Executive dashboards", "Automation"]
+      },
+      {
+        "title": "Binational Operations & Orchestration",
+        "description": "Operational orchestration between USA, EU, and LATAM with regulatory alignment.",
+        "features": ["U.S-EU-LATAM Management", "Binational logistics", "Permits and licenses"]
+      },
+      {
+        "title": "Modular Implementation Units",
+        "description": "Technical and operational execution through replicable modular units.",
+        "features": ["Specialized PMO", "Cost control", "Risk management"]
+      },
+      {
+        "title": "Sustainability & Circular Systems",
+        "description": "Sustainable, resilient models aligned with global ESG standards.",
+        "features": ["Circular models", "Energy optimization", "ESG reporting"]
+      }
+    ]
+  },
+  "sectors": {
+    "label": "STRATEGIC SECTORS",
+    "headline": "Expertise in Critical Industries",
+    "description": "We operate in strategic sectors where precision, compliance, and efficiency are fundamental to success.",
+    "items": [
+      { "name": "Energy & Hydrocarbons", "icon": "Zap" },
+      { "name": "Mining & Critical Minerals", "icon": "Mountain" },
+      { "name": "Infrastructure", "icon": "Building2" },
+      { "name": "Healthcare", "icon": "Heart" },
+      { "name": "Technology", "icon": "Cpu" },
+      { "name": "Manufacturing", "icon": "Factory" },
+      { "name": "Logistics", "icon": "Truck" },
+      { "name": "Defense", "icon": "Shield" }
+    ]
+  },
+  "experience": {
+    "label": "PROVEN EXPERIENCE",
+    "headline": "Projects that Define the Standard",
+    "description": "Our track record includes flagship projects in critical infrastructure, energy, healthcare, and technology.",
+    "projects": [
+      {
+        "title": "Panama Canal Expansion",
+        "location": "Panama",
+        "value": "$19.4M",
+        "description": "Open-pit quarry exploitation and aggregate supply for the canal expansion.",
+        "impact": "76 direct jobs, 304 indirect"
+      },
+      {
+        "title": "Automated Medical Storage System",
+        "location": "Venezuela",
+        "value": "$897M",
+        "description": "Design and implementation of integrated automated storage system for medical supplies distribution.",
+        "impact": "35% improvement in medication delivery"
+      },
+      {
+        "title": "Tortugo-Llurimaguas Hydroelectric Project",
+        "location": "Ecuador",
+        "value": "$369M",
+        "description": "Engineering and construction of hydroelectric reservoirs with 800m and 1150m tunnels.",
+        "impact": "560 MW generation capacity"
+      }
+    ]
+  },
+  "whyUs": {
+    "label": "DIFFERENTIATORS",
+    "headline": "Why Synapsis Global Inc.?",
+    "items": [
+      {
+        "title": "Replicable Modular Architecture",
+        "description": "Interoperable modules that can be scaled, cloned, and adapted to any critical value chain."
+      },
+      {
+        "title": "Tri-Normative Integration",
+        "description": "Simultaneous alignment with USA, LATAM, and EU standards, uncommon management in the market."
+      },
+      {
+        "title": "Binational Orchestration as a Service",
+        "description": "We don't just advise: we operate as integrators, connecting public, private, and community actors."
+      },
+      {
+        "title": "Applied Operational Intelligence",
+        "description": "We convert data into decisions, decisions into processes, and processes into resilience."
+      },
+      {
+        "title": "Compliance as Competitive Advantage",
+        "description": "We turn regulatory compliance into a driver for market access and financing."
+      },
+      {
+        "title": "Multi-level Execution Capability",
+        "description": "From strategy to operation, with local teams and international standards."
+      }
+    ]
+  },
+  "contact": {
+    "label": "CONTACT US",
+    "headline": "Start Your Transformation",
+    "description": "We are ready to turn your most ambitious projects into tangible realities. Connect with our team of experts.",
+    "info": {
+      "address": "1309 Coffeen Avenue STE 1200, Sheridan Wyoming 82801, USA",
+      "phone": "(737) 288 7363 / (737) 383 8757",
+      "email": "sinapsisglobalinc@gmail.com"
+    },
+    "form": {
+      "name": "Full name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "country": "Country",
+      "projectType": "Project type",
+      "message": "Message",
+      "privacy": "I accept the privacy policy",
+      "submit": "Send Inquiry",
+      "projectTypes": [
+        "Strategic Consulting",
+        "Project Management",
+        "ISO Compliance",
+        "Binational Operations",
+        "Digitalization",
+        "Other"
+      ]
+    }
+  },
+  "footer": {
+    "tagline": "Synonymous with rigorous experience, agile execution, and process optimization.",
+    "services": "Services",
+    "sectors": "Sectors",
+    "contact": "Contact",
+    "copyright": "© 2025 Synapsis Global Inc. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

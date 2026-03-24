@@ -1,0 +1,180 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "services": "Servicios",
+    "sectors": "Sectores",
+    "experience": "Experiencia",
+    "contact": "Contacto",
+    "cta": "Consulta Gratis"
+  },
+  "hero": {
+    "label": "CONSULTORÍA ESTRATÉGICA GLOBAL",
+    "headline": "Transformamos Proyectos Complejos en Activos Resilientes",
+    "description": "Con 27+ años de experiencia, integramos ingeniería, tecnología y cumplimiento normativo para optimizar cadenas de valor críticas en EE.UU., Europa y América Latina.",
+    "primaryCta": "Descubre Nuestras Soluciones",
+    "secondaryCta": "Contáctanos",
+    "trustBadge": "✓ Operando en 15+ países | ✓ $2.5B+ en proyectos ejecutados"
+  },
+  "about": {
+    "label": "QUIÉNES SOMOS",
+    "headline": "El Nodo Central de la Excelencia Operativa",
+    "paragraph1": "Synapsis Global Inc. es una corporación aliada con experiencia corporativa y operativa en sectores público y privado. Nos especializamos en la integración técnica, estratégica, trazable y regulatoria para optimizar procesos a través de la mejora continua.",
+    "paragraph2": "Servimos como puente estratégico entre Estados Unidos, Europa y América Latina, ofreciendo soluciones modulares, trazables y escalables que fortalecen la resiliencia, eficiencia y rentabilidad de nuestros clientes.",
+    "highlight": "27+ años de experiencia | Operaciones en 15+ países | $2.5B+ en proyectos ejecutados",
+    "stats": {
+      "years": { "value": "27+", "label": "Años de Experiencia" },
+      "countries": { "value": "15+", "label": "Países" },
+      "projects": { "value": "$2.5B+", "label": "Proyectos Ejecutados" },
+      "platforms": { "value": "6", "label": "Plataformas Modulares" }
+    }
+  },
+  "services": {
+    "label": "NUESTRAS PLATAFORMAS",
+    "headline": "Seis Módulos Interoperables para la Transformación Integral",
+    "description": "Cada plataforma es un módulo que se alimenta de las mismas capacidades base, permitiendo replicabilidad, escalabilidad e interoperabilidad total.",
+    "platforms": [
+      {
+        "title": "Strategic Value Chain Integration",
+        "description": "Integra, optimiza y fortalece cadenas de valor críticas mediante mapeo, integración de sistemas y diseño de nodos estratégicos.",
+        "features": ["Mapeo de cadenas", "Integración de sistemas", "Benchmarking internacional"]
+      },
+      {
+        "title": "Regulatory & Compliance Systems",
+        "description": "Estandarización, cumplimiento y gobernanza multinivel bajo normas ISO, API, ASME, IEC.",
+        "features": ["Implementación ISO", "Auditorías internas", "Matrices ESG"]
+      },
+      {
+        "title": "Digital & Operational Intelligence",
+        "description": "Digitalización avanzada para control, trazabilidad y toma de decisiones en tiempo real.",
+        "features": ["Digital twins", "Dashboards ejecutivos", "Automatización"]
+      },
+      {
+        "title": "Binational Operations & Orchestration",
+        "description": "Orquestación operativa entre EE.UU., UE y LATAM con alineación regulatoria.",
+        "features": ["Gestión U.S-EU-LATAM", "Logística binacional", "Permisos y licencias"]
+      },
+      {
+        "title": "Modular Implementation Units",
+        "description": "Ejecución técnica y operativa mediante unidades modulares replicables.",
+        "features": ["PMO especializada", "Control de costos", "Gestión de riesgos"]
+      },
+      {
+        "title": "Sustainability & Circular Systems",
+        "description": "Modelos sostenibles, resilientes y alineados con estándares globales ESG.",
+        "features": ["Modelos circulares", "Optimización energética", "Reportes ESG"]
+      }
+    ]
+  },
+  "sectors": {
+    "label": "SECTORES ESTRATÉGICOS",
+    "headline": "Expertise en Industrias Críticas",
+    "description": "Operamos en sectores estratégicos donde la precisión, el cumplimiento y la eficiencia son fundamentales para el éxito.",
+    "items": [
+      { "name": "Energía & Hidrocarburos", "icon": "Zap" },
+      { "name": "Minería & Minerales Críticos", "icon": "Mountain" },
+      { "name": "Infraestructura", "icon": "Building2" },
+      { "name": "Salud", "icon": "Heart" },
+      { "name": "Tecnología", "icon": "Cpu" },
+      { "name": "Manufactura", "icon": "Factory" },
+      { "name": "Logística", "icon": "Truck" },
+      { "name": "Defensa", "icon": "Shield" }
+    ]
+  },
+  "experience": {
+    "label": "EXPERIENCIA COMPROBADA",
+    "headline": "Proyectos que Definen el Estándar",
+    "description": "Nuestro track record incluye proyectos emblemáticos en infraestructura crítica, energía, salud y tecnología.",
+    "projects": [
+      {
+        "title": "Ampliación del Canal de Panamá",
+        "location": "Panamá",
+        "value": "$19.4M",
+        "description": "Explotación de cantera a cielo abierto y suministro de agregados para la ampliación del canal.",
+        "impact": "76 empleos directos, 304 indirectos"
+      },
+      {
+        "title": "Sistema de Almacenamiento Médico Automatizado",
+        "location": "Venezuela",
+        "value": "$897M",
+        "description": "Diseño e implementación de sistema integrado de almacenamiento automatizado para distribución de insumos médicos.",
+        "impact": "35% mejora en entrega de medicamentos"
+      },
+      {
+        "title": "Proyecto Hidroeléctrico Tortugo-Llurimaguas",
+        "location": "Ecuador",
+        "value": "$369M",
+        "description": "Ingeniería y construcción de embalses hidroeléctricos con túneles de 800m y 1150m.",
+        "impact": "560 MW de capacidad generada"
+      }
+    ]
+  },
+  "whyUs": {
+    "label": "DIFERENCIADORES",
+    "headline": "¿Por Qué Synapsis Global Inc.?",
+    "items": [
+      {
+        "title": "Arquitectura Modular Replicable",
+        "description": "Módulos interoperables que pueden escalarse, clonarse y adaptarse a cualquier cadena de valor crítica."
+      },
+      {
+        "title": "Integración Trinormativa",
+        "description": "Alineación simultánea a estándares de EE.UU., LATAM y UE, gestión poco común en el mercado."
+      },
+      {
+        "title": "Orquestación Binacional como Servicio",
+        "description": "No solo asesoramos: operamos como integrador, conectando actores públicos, privados y comunitarios."
+      },
+      {
+        "title": "Inteligencia Operativa Aplicada",
+        "description": "Convertimos datos en decisiones, decisiones en procesos y procesos en resiliencia."
+      },
+      {
+        "title": "Compliance como Ventaja Competitiva",
+        "description": "Convertimos el cumplimiento normativo en motor de acceso a mercados y financiamiento."
+      },
+      {
+        "title": "Capacidad de Ejecución Multinivel",
+        "description": "Desde la estrategia hasta la operación, con equipos locales y estándares internacionales."
+      }
+    ]
+  },
+  "contact": {
+    "label": "CONTÁCTANOS",
+    "headline": "Inicia tu Transformación",
+    "description": "Estamos listos para convertir tus proyectos más ambiciosos en realidades tangibles. Conecta con nuestro equipo de expertos.",
+    "info": {
+      "address": "1309 Coffeen Avenue STE 1200, Sheridan Wyoming 82801, USA",
+      "phone": "(737) 288 7363 / (737) 383 8757",
+      "email": "sinapsisglobalinc@gmail.com"
+    },
+    "form": {
+      "name": "Nombre completo",
+      "company": "Empresa",
+      "email": "Email",
+      "phone": "Teléfono",
+      "country": "País",
+      "projectType": "Tipo de proyecto",
+      "message": "Mensaje",
+      "privacy": "Acepto la política de privacidad",
+      "submit": "Enviar Consulta",
+      "projectTypes": [
+        "Consultoría Estratégica",
+        "Gestión de Proyectos",
+        "Cumplimiento ISO",
+        "Operaciones Binacionales",
+        "Digitalización",
+        "Otro"
+      ]
+    }
+  },
+  "footer": {
+    "tagline": "Sinónimo de experiencia rigurosa, ágil ejecución y optimización de procesos.",
+    "services": "Servicios",
+    "sectors": "Sectores",
+    "contact": "Contacto",
+    "copyright": "© 2025 Synapsis Global Inc. Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  }
+}

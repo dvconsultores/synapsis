@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Synapsis Brand Colors */
+    --synapsis-dark: 216 52% 9%;
+    --synapsis-navy: 212 52% 24%;
+    --synapsis-blue: 207 51% 35%;
+    --synapsis-emerald: 156 100% 33%;
+    --synapsis-emerald-light: 156 100% 42%;
+    --synapsis-cyan: 193 100% 50%;
+    --synapsis-gold: 45 68% 47%;
+    
+    /* shadcn variables */
+    --background: 216 52% 9%;
+    --foreground: 0 0% 100%;
+    --card: 212 52% 18%;
+    --card-foreground: 0 0% 100%;
+    --popover: 216 52% 9%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 156 100% 33%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 212 52% 24%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 212 30% 20%;
+    --muted-foreground: 210 20% 65%;
+    --accent: 193 100% 50%;
+    --accent-foreground: 216 52% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 212 30% 25%;
+    --input: 212 30% 20%;
+    --ring: 156 100% 33%;
+    --radius: 0.625rem;
+    
+    /* Animation Easings */
+    --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-expo-in: cubic-bezier(0.7, 0, 0.84, 0);
+    --ease-elastic: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-dramatic: cubic-bezier(0.87, 0, 0.13, 1);
+    --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+    --ease-neural: cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-[#0a1628] text-white antialiased;
+    font-family: 'Open Sans', sans-serif;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+@layer components {
+  /* Section Label */
+  .section-label {
+    @apply text-xs font-bold tracking-[0.2em] uppercase text-[#00a86b];
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  /* Gradient Backgrounds */
+  .bg-hero-gradient {
+    background: linear-gradient(135deg, #0a1628 0%, #1e3a5f 50%, #0f172a 100%);
+  }
+  
+  .bg-card-gradient {
+    background: linear-gradient(145deg, rgba(30, 58, 95, 0.8) 0%, rgba(10, 22, 40, 0.9) 100%);
+  }
+  
+  .bg-glow-gradient {
+    background: radial-gradient(ellipse at center, rgba(0, 168, 107, 0.3) 0%, transparent 70%);
+  }
+  
+  .accent-line {
+    background: linear-gradient(90deg, #00a86b 0%, #00d4ff 100%);
+  }
+  
+  /* Button Styles */
+  .btn-primary {
+    @apply px-8 py-4 bg-[#00a86b] text-white font-semibold rounded-lg;
+    @apply transition-all duration-300;
+    @apply hover:bg-[#00d48a] hover:scale-105;
+    @apply hover:shadow-[0_10px_40px_rgba(0,168,107,0.4)];
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  .btn-secondary {
+    @apply px-8 py-4 bg-transparent border-2 border-[#00a86b] text-[#00a86b] font-semibold rounded-lg;
+    @apply transition-all duration-300;
+    @apply hover:bg-[rgba(0,168,107,0.1)] hover:border-[#00d48a] hover:text-[#00d48a];
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  /* Card Styles */
+  .service-card {
+    @apply p-8 rounded-2xl border border-[rgba(0,168,107,0.2)];
+    background: linear-gradient(145deg, rgba(30, 58, 95, 0.8) 0%, rgba(10, 22, 40, 0.9) 100%);
+    @apply transition-all duration-500;
+    transform-style: preserve-3d;
+  }
+  
+  .service-card:hover {
+    @apply border-[#00a86b];
+    box-shadow: 0 20px 60px rgba(0, 168, 107, 0.2);
+  }
+  
+  /* Input Styles */
+  .input-field {
+    @apply w-full px-4 py-4 bg-[rgba(255,255,255,0.05)] border border-[rgba(255,255,255,0.1)] rounded-lg;
+    @apply text-white placeholder:text-gray-400;
+    @apply transition-all duration-300;
+    @apply focus:border-[#00a86b] focus:outline-none focus:ring-2 focus:ring-[rgba(0,168,107,0.3)];
+  }
+  
+  /* Stat Number */
+  .stat-number {
+    @apply text-6xl md:text-7xl font-extrabold text-[#00a86b];
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  /* Glow Effects */
+  .glow-emerald {
+    box-shadow: 0 0 30px rgba(0, 168, 107, 0.4);
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 20px rgba(0, 168, 107, 0.5);
+  }
+}
+
+@layer utilities {
+  /* Animation Utilities */
+  .animate-fade-in {
+    animation: fadeIn 0.6s var(--ease-expo-out) forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.7s var(--ease-expo-out) forwards;
+  }
+  
+  .animate-slide-down {
+    animation: slideDown 0.5s var(--ease-expo-out) forwards;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.5s var(--ease-elastic) forwards;
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-pulse-glow {
+    animation: pulseGlow 4s ease-in-out infinite;
+  }
+  
+  /* Perspective for 3D */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  
+  /* Hide scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from { 
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from { 
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to { 
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(0, 168, 107, 0.2);
+  }
+  50% { 
+    box-shadow: 0 0 40px rgba(0, 168, 107, 0.4);
+  }
+}
+
+@keyframes drawLine {
+  from { stroke-dashoffset: 100%; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Selection Color */
+::selection {
+  background: rgba(0, 168, 107, 0.3);
+  color: white;
+}
